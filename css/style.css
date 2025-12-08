@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  z-index: 1;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.center {
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
+}
+
+.welcome {
+  position: relative;
+  background: #E1FF8F;
+  height: 710px;
+}
+.welcome .decoration {
+  position: absolute;
+}
+.welcome .decoration.dec-pos1 {
+  top: 94px;
+  left: 63px;
+}
+.welcome .decoration.dec-pos2 {
+  top: 69px;
+  left: 156px;
+}
+.welcome .decoration.dec-pos3 {
+  top: 538px;
+  right: 455px;
+}
+.welcome .decoration.dec-pos4 {
+  top: 568px;
+  right: 344px;
+}
+.welcome .decoration.dec-pos5 {
+  top: 0;
+  right: 0;
+}
+.welcome .welcome-box {
+  padding-top: 196px;
+  padding-bottom: 156px;
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-content: flex-start;
+}
+
+.welcome-title {
+  color: rgb(32, 32, 39);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 78px;
+  letter-spacing: 0.7px;
+  text-align: left;
+}
+
+.welcome-description {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #202027;
+}
+
+.welcome-btn {
+  text-decoration: none;
+  width: 247px;
+  height: 66px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 28px 16px 28px;
+  box-sizing: border-box;
+  border: 1px solid rgb(32, 32, 39);
+  border-radius: 60px;
+  background: rgb(32, 32, 39);
+  color: rgb(255, 255, 255);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 141.69%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 24px;
+}
+.welcome-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.nav-scroll {
+  padding: 0px;
+  gap: 10px;
+  border: 1px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  -webkit-backdrop-filter: blur(50px);
+  backdrop-filter: blur(50px);
+  background: rgb(188, 236, 48);
+  display: flex;
+  align-items: center;
+  height: 90px;
+  overflow: hidden;
+  gap: 51px;
+  padding-left: 19px;
+}
+.nav-scroll .nav-item {
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgb(32, 32, 39);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 110%;
+  letter-spacing: 1.4px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.games-section {
+  background-color: #202027;
+  position: relative;
+  padding-bottom: 50px;
+}
+.games-section .section-title {
+  padding-top: 94px;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #FFFFFF;
+}
+.games-section .section-text {
+  margin-top: 24px;
+  margin-top: 33px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #FFFFFF;
+}/*# sourceMappingURL=style.css.map */
