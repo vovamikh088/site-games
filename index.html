@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">          
     <title>Document</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,32 +10,96 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="welcome center">
-        <img class="decoration dec-pos1" src="./image/star_top1.png" alt="star">
-        <img class="decoration dec-pos2" src="./image/star_top2.png" alt="star">
-        <img class="decoration dec-pos3" src="./image/star_top3.png" alt="star">
-        <img class="decoration dec-pos4" src="./image/star_top4.png" alt="star">
-        <img class="decoration dec-pos5" src="./image/star_top_big.png" alt="star">
-        <div class="welcome-box">
-            <h1 class="welcome-title">Добро пожаловать <br/>на мой сайт мини-игр</h1>
-            <p class="welcome-description">Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай «Поехали! и приступай.</p>    
-            <a class="welcome-btn">Поехали!</a>
+    <header class="header center">
+        <img class="header__star header__star--1" src="image/star_top1.png" alt="star">
+        <img class="header__star header__star--2" src="image/star_top2.png" alt="star">
+        <img class="header__star header__star--3" src="image/star_top3.png" alt="star">
+        <img class="header__star header__star--4" src="image/star_top4.png" alt="star">
+        <img class="header__star header__star--5" src="image/star_top_big.png" alt="star">
+        <img class="header__star header__star--mob-1" src="image/star_top_big_mob.png" alt="star">
+        <div class="header__content">
+            <h1 class="header__content-title">Добро пожаловать <br/>на мой сайт мини-игр</h1>
+            <p class="header__content-text">Тебе предстоит пройти несколько увлекательных игр. <br/>Если готов, нажимай <b>«Поехали!»</b> и <b>приступай.</b></p>            
+            <a href="#about-games" class="header__content-button">Поехали!</a>
         </div>
-    </div>
+    </header>
     
-    <nav class="nav-scroll">
-        <div class="nav-item">Викторина</div><img class="nav-icon" src="./image/Star.svg" alt="Star">
-        <div class="nav-item">угадай число</div><img class="nav-icon" src="./image/Star.svg" alt="Star">
-        <div class="nav-item">Переверни текст</div><img class="nav-icon" src="./image/Star.svg" alt="Star">
-        <div class="nav-item">Простая арифметика</div><img class="nav-icon" src="./image/Star.svg" alt="Star">
-        <div class="nav-item">Камень, ножницы, бумага</div><img class="nav-icon" src="./image/Star.svg" alt="Star">
-        <div class="nav-item">Генератор случайных цветов</div><img class="nav-icon" src="./image/Star.svg" alt="Star"> 
-    </nav>
+    <section class="line-scroll">
+        <div class="line-scroll__text">Викторина</div><img class="scroll-bar__img" src="image/Star.svg" alt="Star">
+        <div class="line-scroll__text">угадай число</div><img class="scroll-bar__img" src="image/Star.svg" alt="Star">
+        <div class="line-scroll__text">Переверни текст</div><img class="scroll-bar__img" src="image/Star.svg" alt="Star">
+        <div class="line-scroll__text">Простая арифметика</div><img class="scroll-bar__img" src="image/Star.svg" alt="Star">
+        <div class="line-scroll__text">Камень, ножницы, бумага</div><img class="scroll-bar__img" src="image/Star.svg" alt="Star">
+    </section>
 
-    <div class="games-section center">
-        <div class="section-header">
-            <h1 class="section-title">Об играх</h1>
-            <p class="section-text">В моей коллекции представлено 6 игр на разные темы. <br/>Игры несложные — в них может поиграть каждый.  Все игры доступны для пользования.</p>
+    <section id="about-games" class="about-games center">
+        <img class="about-games__star about-games__star--1" src="image/star_big.png" alt="star">
+        <img class="about-games__star about-games__star--2" src="image/star1.png" alt="star">
+        <img class="about-games__star about-games__star--3" src="image/star2.png" alt="star">
+        <div class="about-games__content">
+            <h1 class="about-games__title">Об играх</h1>
+            <p class="about-games__description">В моей коллекции представлено 6 игр на разные темы. <br/>Игры несложные — в них может поиграть каждый.
+<br/>Все игры доступны для пользования.</p>
         </div>
+
+        <section class="games">
+                <div class="games__two"><article class="card-game">
+                    <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-1.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 1</p>
+                            <p class="card-game__name">Угадай число</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="card-game">
+                    <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-4.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 4</p>
+                            <p class="card-game__name">Камень, <br/>ножницы, <br/>бумага</p>
+                        </div>
+                    </a>
+                </article></div>
+                <div class="games__two"><article class="card-game">
+
+                <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-2.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 2</p>
+                            <p class="card-game__name">Простая арифметика</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="card-game">
+                    <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-5.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 5</p>
+                            <p class="card-game__name">Простая викторина</p>
+                        </div>
+                    </a>
+                </article></div>
+                <div class="games__two"><article class="card-game">
+                    <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-3.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 3</p>
+                            <p class="card-game__name">Переверни текст</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="card-game">
+                    <a class="card-game__link" href="">
+                        <img class="card-game__img" src="image/game-6.jpg" alt="обложка карточки">
+                        <div class="card-game__content">
+                            <p class="card-game__number">Игра № 6</p>
+                            <p class="card-game__name">Генератор <br/>случайных <br/>цветов</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </section>
 </body>
 </html>
