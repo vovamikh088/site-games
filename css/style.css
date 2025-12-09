@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   z-index: 1;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -13,37 +14,39 @@ body {
   padding-right: calc(50% - 600px);
 }
 
-.welcome {
+.header {
   position: relative;
   background: #E1FF8F;
-  height: 710px;
+  padding-top: 196px;
+  padding-bottom: 156px;
 }
-.welcome .decoration {
+.header__star {
   position: absolute;
 }
-.welcome .decoration.dec-pos1 {
+.header__star--1 {
   top: 94px;
   left: 63px;
 }
-.welcome .decoration.dec-pos2 {
+.header__star--2 {
   top: 69px;
   left: 156px;
 }
-.welcome .decoration.dec-pos3 {
+.header__star--3 {
   top: 538px;
   right: 455px;
 }
-.welcome .decoration.dec-pos4 {
+.header__star--4 {
   top: 568px;
   right: 344px;
 }
-.welcome .decoration.dec-pos5 {
+.header__star--5 {
   top: 0;
   right: 0;
 }
-.welcome .welcome-box {
-  padding-top: 196px;
-  padding-bottom: 156px;
+.header__star--mob-1 {
+  display: none;
+}
+.header__content {
   display: flex;
   gap: 24px;
   flex-direction: column;
@@ -51,7 +54,7 @@ body {
   align-content: flex-start;
 }
 
-.welcome-title {
+.header__content-title {
   color: rgb(32, 32, 39);
   font-size: 64px;
   font-weight: 700;
@@ -60,7 +63,7 @@ body {
   text-align: left;
 }
 
-.welcome-description {
+.header__content-text {
   font-size: 24px;
   line-height: 32px;
   letter-spacing: 0px;
@@ -68,7 +71,7 @@ body {
   color: #202027;
 }
 
-.welcome-btn {
+.header__content-button {
   text-decoration: none;
   width: 247px;
   height: 66px;
@@ -89,27 +92,28 @@ body {
   text-align: center;
   margin-top: 24px;
 }
-.welcome-btn:hover {
+.header__content-button:hover {
   background-color: white;
   color: black;
 }
 
-.nav-scroll {
+.line-scroll {
+  background: rgb(188, 236, 48);
+  width: 100%;
+  overflow: hidden;
   padding: 0px;
   gap: 10px;
   border: 1px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   -webkit-backdrop-filter: blur(50px);
   backdrop-filter: blur(50px);
-  background: rgb(188, 236, 48);
   display: flex;
   align-items: center;
   height: 90px;
-  overflow: hidden;
   gap: 51px;
   padding-left: 19px;
 }
-.nav-scroll .nav-item {
+.line-scroll__text {
   text-transform: uppercase;
   white-space: nowrap;
   color: rgb(32, 32, 39);
@@ -121,13 +125,36 @@ body {
   text-transform: uppercase;
 }
 
-.games-section {
+.about-games {
   background-color: #202027;
   position: relative;
   padding-bottom: 50px;
-}
-.games-section .section-title {
   padding-top: 94px;
+  display: flex;
+  gap: 72px;
+  flex-direction: column;
+}
+.about-games__star {
+  position: absolute;
+}
+.about-games__star--1 {
+  top: 110px;
+  right: 0;
+}
+.about-games__star--2 {
+  top: 770px;
+  left: 28px;
+}
+.about-games__star--3 {
+  top: 822px;
+  left: 45px;
+}
+.about-games__content {
+  display: flex;
+  gap: 33px;
+  flex-direction: column;
+}
+.about-games__title {
   font-weight: 700;
   font-size: 64px;
   line-height: 100%;
@@ -135,13 +162,66 @@ body {
   vertical-align: middle;
   color: #FFFFFF;
 }
-.games-section .section-text {
-  margin-top: 24px;
-  margin-top: 33px;
+.about-games__description {
   font-weight: 400;
   font-size: 24px;
   line-height: 32px;
   letter-spacing: 0px;
   vertical-align: middle;
   color: #FFFFFF;
+}
+
+.games {
+  display: flex;
+  gap: 32px;
+}
+.games__two {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.card-game {
+  background-color: white;
+  width: 378px;
+  border-radius: 30px;
+}
+.card-game__link {
+  text-decoration: none;
+}
+.card-game__img {
+  border-radius: 30px;
+  width: 100%;
+}
+.card-game__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 32px 36px 32px;
+}
+.card-game__number {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: 0px;
+  vertical-align: bottom;
+  color: #202027;
+  border-radius: 52.58px;
+  background: rgb(247, 247, 247);
+  width: 108px;
+  height: 36px;
+  text-align: center;
+  line-height: 36px;
+}
+.card-game__name {
+  text-decoration-line: none;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  color: #202027;
+  line-height: 37px;
 }/*# sourceMappingURL=style.css.map */
