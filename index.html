@@ -45,7 +45,7 @@
 
         <div class="games">
                 <div class="games__two"><article class="card-game">
-                    <a class="card-game__link" href="">
+                    <a class="card-game__link" href="#guess-num">
                         <img class="card-game__img" src="image/game-1.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 1</h3>
@@ -53,8 +53,8 @@
                         </div>
                     </a>
                 </article>
-                <article class="card-game" href="">
-                    <a class="card-game__link">
+                <article class="card-game">
+                    <a class="card-game__link" href="#rps">
                         <img class="card-game__img" src="image/game-4.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 4</h3>
@@ -63,7 +63,7 @@
                     </a>
                 </article></div>
                 <div class="games__two"><article class="card-game">
-                    <a class="card-game__link" href="">
+                    <a class="card-game__link" href="#simple-arithmetic">
                         <img class="card-game__img" src="image/game-2.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 2</h3>
@@ -72,7 +72,7 @@
                     </a>
                 </article>
                 <article class="card-game">
-                    <a class="card-game__link" href="">
+                    <a class="card-game__link" href="#simple-quiz">
                         <img class="card-game__img" src="image/game-5.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 5</h3>
@@ -81,7 +81,7 @@
                     </a>
                 </article></div>
                 <div class="games__two"><article class="card-game">
-                    <a class="card-game__link" href="">
+                    <a class="card-game__link" href="#turn-text">
                         <img class="card-game__img" src="image/game-3.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 3</h3>
@@ -90,7 +90,7 @@
                     </a>
                 </article>
                 <article class="card-game">
-                    <a class="card-game__link" href="">
+                    <a class="card-game__link" href="#random-color">
                         <img class="card-game__img" src="image/game-6.jpg" alt="обложка карточки">
                         <div class="card-game__content">
                             <h3 class="card-game__number">Игра № 6</h3>
@@ -101,6 +101,71 @@
             </div>
         </div>
     </section>
+
+
+
+    <section class="games-main center">
+        <img class="games-main__star games-main__star--1" src="image/star1.png" alt="star">
+        <img class="games-main__star games-main__star--2" src="image/star2.png" alt="star">
+        <img class="games-main__star games-main__star--3" src="image/star1.png" alt="star">
+        <img class="games-main__star games-main__star--4" src="image/star2.png" alt="star">
+        <h1 class="games-main__main-title">Мини-игры</h1>
+
+        <article id="guess-num" class="games-main__card">
+            <div class="games-main__content">
+                <p class="games-main__title">Угадай число</p>
+                <p class="games-main__description">Попробуй угадать случайное <br/>число от 1 до 100.</p>
+                <button class="games-main__button">Играть!</button>
+            </div>
+            <img class="games-main__image" src="image/game-big-1.png" alt="обложка игры">
+        </article>
+
+        <article id="simple-arithmetic" class="games-main__card">
+            <img class="games-main__image" src="image/game-big-2.png" alt="обложка игры">
+            <div class="games-main__content">
+                <p class="games-main__title">Простая арифметика</p>
+                <p class="games-main__description">Попробуй решить простые арифметические задачи.</p>
+                <button class="games-main__button">Играть!</button>
+            </div>
+        </article>
+
+        <article id="turn-text" class="games-main__card">
+            <div class="games-main__content">
+                <p class="games-main__title">Переверни текст</p>
+                <p class="games-main__description">Попробуй ввести текст, который <br/>будет перевернут.</p>
+                <button class="games-main__button">Играть!</button>
+            </div>
+            <img class="games-main__image" src="image/game-big-3.png" alt="обложка игры">
+        </article>
+
+        <article id="simple-quiz" class="games-main__card">
+            <img class="games-main__image" src="image/game-big-4.png" alt="обложка игры">
+            <div class="games-main__content">
+                <p class="games-main__title">Простая викторина</p>
+                <p class="games-main__description">Отвечай на вопросы викторины <br/>с вариантами ответов.</p>
+                <button class="games-main__button">Играть!</button></div>
+        </article>
+
+        <article id="rps" class="games-main__card">
+            <div class="games-main__content">
+                <p class="games-main__title">Камень, <br/>ножницы, <br/>бумага</p>
+                <p class="games-main__description">Сыграй в популярную игру <br/>против компьютера.</p>
+                <button class="games-main__button">Играть!</button>
+            </div>
+            <img class="games-main__image" src="image/game-big-5.png" alt="обложка игры">
+        </article>
+
+        <article id="random-color" class="games-main__card">
+            <img class="games-main__image" src="image/game-big-6.png" alt="обложка игры">
+            <div class="games-main__content">
+                <p class="games-main__title">Генератор случайных <br/>цветов</p>
+                <p class="games-main__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
+                <button class="games-main__button">Играть!</button>
+            </div>
+        </article>
+    </section>
+
+
     <section class="games-mobile">
         <h1 class="games-mobile__title">Мини-игры</h1>
             <div class="games-mobile__div">
@@ -154,5 +219,8 @@
             </article>
             </div>
     </section>
+    <footer class="footer">
+        <p class="footer__text">Все права защищены.</p>
+    </footer>
 </body>
 </html>
