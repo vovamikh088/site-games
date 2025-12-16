@@ -114,7 +114,10 @@ body {
 
 .line-scroll {
     background: rgb(188, 236, 48);
-    width: 100%;
+    padding-left: 19px;
+
+    &-div {
+        width: 100%;
         padding: 0px;
         gap: 10px;
         border: 1px;
@@ -125,8 +128,9 @@ body {
         align-items: center;
         height: 90px;
         gap: 51px;
-        padding-left: 19px;
         overflow: hidden;
+    }
+
    
 
     &__text {
@@ -526,6 +530,9 @@ body {
 
     }
 
+    .games-main {
+        display: none;
+    }
 
     
 
@@ -550,6 +557,11 @@ body {
 
         &__title {
             color: #FFFFFF;
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 49px;
+            letter-spacing: 0px;
+            text-align: left;
 }}
 
 .card-game-mobile {
@@ -615,6 +627,19 @@ body {
         color: #FFFFFF;
         cursor: pointer;    
         margin-top: 16px;
+    }
+}
+
+.footer {
+    height: 100px;
+
+    &__text {
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 20px;
+        letter-spacing: 0px;
+        text-align: center;
+        color: #000;
     }
 }
 }
